@@ -1,2 +1,0 @@
-class Car:
-    pass #PLACEHOLDER THAT DOES NOTHING
